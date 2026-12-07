@@ -145,20 +145,6 @@ I enjoy building useful, responsive and interactive web applications while conti
 ---
 
 <!-- ========================================================= -->
-
-<!--                   🚀 FEATURED PROJECTS                    -->
-
-<!-- ========================================================= -->
-
-<div align="center">
-
-## 🚀 Featured Projects
-
-<br>
-
-</div>
-
-<!-- ========================================================= -->
 <!--                   🚀 FEATURED PROJECTS                    -->
 <!-- ========================================================= -->
 
@@ -225,9 +211,9 @@ alt="RailOne Railway Ticket System"
 <td width="50%" align="center" valign="middle">
 
 <img
-src="https://images.unsplash.com/photo-1771946309002-80d0d41affa7?auto=format&fit=crop&fm=jpg&q=80&w=1000"
-width="100%"
-alt="Blood Donation and Healthcare"
+  src="https://img.magnific.com/free-vector/happy-world-blood-donor-day-red-white-black-background-social-media-design-banner-free-vector_1340-21568.jpg"
+  width="100%"
+  alt="Blood Donation Project Banner"
 />
 
 </td>
