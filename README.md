@@ -191,7 +191,7 @@ A full-stack railway ticket management application designed to simplify railway 
 <td width="50%" align="center">
 
 <img
-src="./assets/railone-banner.webp"
+src="https://github.com/abdul-18-M/abdul-18-M/raw/main/assets/railone-banner.webp"
 width="100%"
 alt="RailOne - Indian Railways Ticket Booking System"
 />
