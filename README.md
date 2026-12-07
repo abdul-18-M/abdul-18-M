@@ -205,9 +205,9 @@ alt="RailOne - Indian Railways Ticket Booking System"
 <td width="50%" align="center">
 
 <img
-src="https://cdn-icons-png.flaticon.com/512/2966/2966327.png"
-width="220"
-alt="Blood Donation"
+src="https://raw.githubusercontent.com/abdul-18-M/abdul-18-M/main/e13cb963-ab3c-402a-8844-2ac8e1c5eaed.webp"
+width="100%"
+alt="RailOne - Indian Railways Ticket Booking System"
 />
 
 </td>
