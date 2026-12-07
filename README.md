@@ -158,6 +158,20 @@ I enjoy building useful, responsive and interactive web applications while conti
 
 </div>
 
+<!-- ========================================================= -->
+<!--                   🚀 FEATURED PROJECTS                    -->
+<!-- ========================================================= -->
+
+<div align="center">
+
+## 🚀 Featured Projects
+
+<br>
+
+</div>
+
+<!-- ================= RAILONE PROJECT ================= -->
+
 <table>
 <tr>
 
@@ -188,11 +202,62 @@ A full-stack railway ticket management application designed to simplify railway 
 
 </td>
 
+<td width="50%" align="center" valign="middle">
+
 <img
-src="https://github.com/abdul-18-M/abdul-18-M/raw/main/railone-banner.webp"
+src="https://raw.githubusercontent.com/abdul-18-M/abdul-18-M/main/e13cb963-ab3c-402a-8844-2ac8e1c5eaed.webp"
 width="100%"
-alt="RailOne - Indian Railways Ticket Booking System"
+alt="RailOne Railway Ticket System"
 />
+
+</td>
+
+</tr>
+</table>
+
+<br><br>
+
+<!-- ================= BLOOD DONATION PROJECT ================= -->
+
+<table>
+<tr>
+
+<td width="50%" align="center" valign="middle">
+
+<img
+src="https://images.unsplash.com/photo-1771946309002-80d0d41affa7?auto=format&fit=crop&fm=jpg&q=80&w=1000"
+width="100%"
+alt="Blood Donation and Healthcare"
+/>
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🩸 Blood Donation Management System
+
+A web application for managing blood donors, donation records and blood stock.
+
+**Tech Stack**
+
+`HTML` `CSS` `JavaScript`
+`Flask` `SQL`
+
+**Features**
+
+* 🩸 Donor registration
+* 🔐 Donor login
+* ❤️ Donation history
+* 📋 Request management
+* 👨‍💼 Admin controls
+* 🩸 Blood stock management
+* 🗄️ SQL database
+
+<a href="YOUR_BLOOD_DONATION_REPOSITORY_LINK">
+<img src="https://img.shields.io/badge/VIEW%20SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Blood Donation Source">
+</a>
+
+</td>
 
 </tr>
 </table>
@@ -202,15 +267,7 @@ alt="RailOne - Indian Railways Ticket Booking System"
 <table>
 <tr>
 
-<td width="50%" align="center">
 
-<img
-src="https://raw.githubusercontent.com/abdul-18-M/abdul-18-M/main/e13cb963-ab3c-402a-8844-2ac8e1c5eaed.webp"
-width="100%"
-alt="RailOne - Indian Railways Ticket Booking System"
-/>
-
-</td>
 
 <td width="50%" valign="top">
 
