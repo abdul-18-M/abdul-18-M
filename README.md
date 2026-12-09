@@ -94,11 +94,6 @@ I enjoy building useful, responsive and interactive web applications while conti
 <br><br>
 
 
-
-
-
-
-
 </td>
 
 </tr>
@@ -249,41 +244,6 @@ A web application for managing blood donors, donation records and blood stock.
 </table>
 
 <br>
-
-<table>
-<tr>
-
-
-
-<td width="50%" valign="top">
-
-### 🩸 Blood Donation Management System
-
-A web application for managing blood donors, donation records and blood stock.
-
-**Tech Stack**
-
-`HTML` `CSS` `JavaScript`
-`Flask` `SQL`
-
-**Features**
-
-* 🩸 Donor registration
-* 🔐 Donor login
-* ❤️ Donation history
-* 📋 Request management
-* 👨‍💼 Admin controls
-* 🩸 Blood stock management
-* 🗄️ SQL database
-
-<a href="YOUR_BLOOD_DONATION_REPOSITORY_LINK">
-<img src="https://img.shields.io/badge/VIEW%20SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Blood Donation Source">
-</a>
-
-</td>
-
-</tr>
-</table>
 
 ---
 
